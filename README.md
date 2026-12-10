@@ -20,6 +20,28 @@ npm run preview
 
 The production site is generated in `dist/`. Assets use relative build paths so the app can be hosted at the root or under a subdirectory. No server, accounts, API keys, or external font requests are required.
 
+## GitHub Pages deployment
+
+Public URL: https://sakunah.com/qr-gen/.
+
+The app is published in the `qr-gen/` directory of `sakunaharinda/sakunaharinda.github.io`, whose existing GitHub Pages site owns `sakunah.com`. This source repository remains `sakunaharinda/qr-code-generator`. The portfolio's existing Pages deployment publishes the compiled app alongside the portfolio.
+
+Build with the deployment path embedded in asset URLs:
+
+```sh
+npm run build:pages
+```
+
+To publish an update, copy the contents of `dist/` into `qr-gen/` in the portfolio repository, commit that directory, and push its `master` branch. Leave the portfolio's root `index.html` and `CNAME` intact. A push to this source repository alone does not publish an update to the website.
+
+Verify a deployed version with:
+
+```sh
+QR_PAGES_URL=https://sakunah.com/qr-gen/ npm run test:pages
+```
+
+The same smoke test can target a local static server hosting the portfolio directory.
+
 ## Features
 
 - Website URL validation, with automatic `https://` when omitted.

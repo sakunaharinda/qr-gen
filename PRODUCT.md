@@ -19,7 +19,7 @@ Generate a static QR code from a website URL, customize it, and copy or download
 - Copy PNG and download PNG at the chosen resolution: 512, 1024, 2048 (default), or 4096 pixels.
 - Default settings, reset, responsive layout, and keyboard-accessible controls.
 - System light/dark theme by default, using the same colors as the user's portfolio.
-- Deployment target remains unspecified.
+- GitHub Pages deployment at https://sakunah.com/qr-gen/, published as compiled static assets inside the portfolio repository's qr-gen/ directory. The application source stays in the QR generator repository.
 
 ## Brand Commitments
 Use the existing portfolio visual system at ../sakunaharinda.github.io/index.html: Manrope typography, ivory and burgundy light palette, plum and rose dark palette, floating liquid-glass header, pill controls, and mobile navigation dock where useful. Preserve these exact theme and glass tokens. No gradients anywhere; glass highlights use inset edges instead of the portfolio's gradient sheen.
