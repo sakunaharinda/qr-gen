@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T03:49:24.649572+00:00",
+  "title": "Design System: QR code generator",
+  "extensions": {
+    "colorMeta": {
+      "light-page": {
+        "role": "neutral",
+        "displayName": "Light Page",
+        "tonalRamp": [
+          "oklch(15% 0.00411 91.45)",
+          "oklch(26% 0.00411 91.45)",
+          "oklch(38% 0.00411 91.45)",
+          "oklch(49% 0.00411 91.45)",
+          "oklch(61% 0.00411 91.45)",
+          "oklch(72% 0.00411 91.45)",
+          "oklch(84% 0.00411 91.45)",
+          "oklch(95% 0.00411 91.45)"
+        ]
+      },
+      "light-surface": {
+        "role": "neutral",
+        "displayName": "Light Surface",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88)",
+          "oklch(26% 0.00000 89.88)",
+          "oklch(38% 0.00000 89.88)",
+          "oklch(49% 0.00000 89.88)",
+          "oklch(61% 0.00000 89.88)",
+          "oklch(72% 0.00000 89.88)",
+          "oklch(84% 0.00000 89.88)",
+          "oklch(95% 0.00000 89.88)"
+        ]
+      },
+      "light-ink": {
+        "role": "neutral",
+        "displayName": "Light Ink",
+        "tonalRamp": [
+          "oklch(15% 0.00629 34.30)",
+          "oklch(26% 0.00629 34.30)",
+          "oklch(38% 0.00629 34.30)",
+          "oklch(49% 0.00629 34.30)",
+          "oklch(61% 0.00629 34.30)",
+          "oklch(72% 0.00629 34.30)",
+          "oklch(84% 0.00629 34.30)",
+          "oklch(95% 0.00629 34.30)"
+        ]
+      },
+      "light-body": {
+        "role": "neutral",
+        "displayName": "Light Body",
+        "tonalRamp": [
+          "oklch(15% 0.02028 61.59)",
+          "oklch(26% 0.02028 61.59)",
+          "oklch(38% 0.02028 61.59)",
+          "oklch(49% 0.02028 61.59)",
+          "oklch(61% 0.02028 61.59)",
+          "oklch(72% 0.02028 61.59)",
+          "oklch(84% 0.02028 61.59)",
+          "oklch(95% 0.02028 61.59)"
+        ]
+      },
+      "light-muted": {
+        "role": "neutral",
+        "displayName": "Light Muted",
+        "tonalRamp": [
+          "oklch(15% 0.02210 46.59)",
+          "oklch(26% 0.02210 46.59)",
+          "oklch(38% 0.02210 46.59)",
+          "oklch(49% 0.02210 46.59)",
+          "oklch(61% 0.02210 46.59)",
+          "oklch(72% 0.02210 46.59)",
+          "oklch(84% 0.02210 46.59)",
+          "oklch(95% 0.02210 46.59)"
+        ]
+      },
+      "light-accent": {
+        "role": "primary",
+        "displayName": "Light Accent",
+        "tonalRamp": [
+          "oklch(15% 0.17128 13.70)",
+          "oklch(26% 0.17128 13.70)",
+          "oklch(38% 0.17128 13.70)",
+          "oklch(49% 0.17128 13.70)",
+          "oklch(61% 0.17128 13.70)",
+          "oklch(72% 0.17128 13.70)",
+          "oklch(84% 0.17128 13.70)",
+          "oklch(95% 0.17128 13.70)"
+        ]
+      },
+      "light-accent-hover": {
+        "role": "primary",
+        "displayName": "Light Accent Hover",
+        "tonalRamp": [
+          "oklch(15% 0.15017 10.27)",
+          "oklch(26% 0.15017 10.27)",
+          "oklch(38% 0.15017 10.27)",
+          "oklch(49% 0.15017 10.27)",
+          "oklch(61% 0.15017 10.27)",
+          "oklch(72% 0.15017 10.27)",
+          "oklch(84% 0.15017 10.27)",
+          "oklch(95% 0.15017 10.27)"
+        ]
+      },
+      "light-accent-wash": {
+        "role": "primary",
+        "displayName": "Light Accent Wash",
+        "tonalRamp": [
+          "oklch(15% 0.01848 356.43)",
+          "oklch(26% 0.01848 356.43)",
+          "oklch(38% 0.01848 356.43)",
+          "oklch(49% 0.01848 356.43)",
+          "oklch(61% 0.01848 356.43)",
+          "oklch(72% 0.01848 356.43)",
+          "oklch(84% 0.01848 356.43)",
+          "oklch(95% 0.01848 356.43)"
+        ]
+      },
+      "light-line": {
+        "role": "neutral",
+        "displayName": "Light Line",
+        "tonalRamp": [
+          "oklch(15% 0.01033 48.61)",
+          "oklch(26% 0.01033 48.61)",
+          "oklch(38% 0.01033 48.61)",
+          "oklch(49% 0.01033 48.61)",
+          "oklch(61% 0.01033 48.61)",
+          "oklch(72% 0.01033 48.61)",
+          "oklch(84% 0.01033 48.61)",
+          "oklch(95% 0.01033 48.61)"
+        ]
+      },
+      "light-button-text": {
+        "role": "neutral",
+        "displayName": "Light Button Text",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88)",
+          "oklch(26% 0.00000 89.88)",
+          "oklch(38% 0.00000 89.88)",
+          "oklch(49% 0.00000 89.88)",
+          "oklch(61% 0.00000 89.88)",
+          "oklch(72% 0.00000 89.88)",
+          "oklch(84% 0.00000 89.88)",
+          "oklch(95% 0.00000 89.88)"
+        ]
+      },
+      "light-control-border": {
+        "role": "neutral",
+        "displayName": "Light Control Border",
+        "tonalRamp": [
+          "oklch(15% 0.01774 50.38)",
+          "oklch(26% 0.01774 50.38)",
+          "oklch(38% 0.01774 50.38)",
+          "oklch(49% 0.01774 50.38)",
+          "oklch(61% 0.01774 50.38)",
+          "oklch(72% 0.01774 50.38)",
+          "oklch(84% 0.01774 50.38)",
+          "oklch(95% 0.01774 50.38)"
+        ]
+      },
+      "light-selection-bg": {
+        "role": "neutral",
+        "displayName": "Light Selection Bg",
+        "tonalRamp": [
+          "oklch(15% 0.03785 357.05)",
+          "oklch(26% 0.03785 357.05)",
+          "oklch(38% 0.03785 357.05)",
+          "oklch(49% 0.03785 357.05)",
+          "oklch(61% 0.03785 357.05)",
+          "oklch(72% 0.03785 357.05)",
+          "oklch(84% 0.03785 357.05)",
+          "oklch(95% 0.03785 357.05)"
+        ]
+      },
+      "light-selection-ink": {
+        "role": "neutral",
+        "displayName": "Light Selection Ink",
+        "tonalRamp": [
+          "oklch(15% 0.08576 4.51)",
+          "oklch(26% 0.08576 4.51)",
+          "oklch(38% 0.08576 4.51)",
+          "oklch(49% 0.08576 4.51)",
+          "oklch(61% 0.08576 4.51)",
+          "oklch(72% 0.08576 4.51)",
+          "oklch(84% 0.08576 4.51)",
+          "oklch(95% 0.08576 4.51)"
+        ]
+      },
+      "light-positive": {
+        "role": "neutral",
+        "displayName": "Light Positive",
+        "tonalRamp": [
+          "oklch(15% 0.07207 161.79)",
+          "oklch(26% 0.07207 161.79)",
+          "oklch(38% 0.07207 161.79)",
+          "oklch(49% 0.07207 161.79)",
+          "oklch(61% 0.07207 161.79)",
+          "oklch(72% 0.07207 161.79)",
+          "oklch(84% 0.07207 161.79)",
+          "oklch(95% 0.07207 161.79)"
+        ]
+      },
+      "light-error": {
+        "role": "neutral",
+        "displayName": "Light Error",
+        "tonalRamp": [
+          "oklch(15% 0.16946 18.02)",
+          "oklch(26% 0.16946 18.02)",
+          "oklch(38% 0.16946 18.02)",
+          "oklch(49% 0.16946 18.02)",
+          "oklch(61% 0.16946 18.02)",
+          "oklch(72% 0.16946 18.02)",
+          "oklch(84% 0.16946 18.02)",
+          "oklch(95% 0.16946 18.02)"
+        ]
+      },
+      "dark-page": {
+        "role": "neutral",
+        "displayName": "Dark Page",
+        "tonalRamp": [
+          "oklch(15% 0.00739 346.04)",
+          "oklch(26% 0.00739 346.04)",
+          "oklch(38% 0.00739 346.04)",
+          "oklch(49% 0.00739 346.04)",
+          "oklch(61% 0.00739 346.04)",
+          "oklch(72% 0.00739 346.04)",
+          "oklch(84% 0.00739 346.04)",
+          "oklch(95% 0.00739 346.04)"
+        ]
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "Dark Surface",
+        "tonalRamp": [
+          "oklch(15% 0.01292 342.77)",
+          "oklch(26% 0.01292 342.77)",
+          "oklch(38% 0.01292 342.77)",
+          "oklch(49% 0.01292 342.77)",
+          "oklch(61% 0.01292 342.77)",
+          "oklch(72% 0.01292 342.77)",
+          "oklch(84% 0.01292 342.77)",
+          "oklch(95% 0.01292 342.77)"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Dark Ink",
+        "tonalRamp": [
+          "oklch(15% 0.00847 349.24)",
+          "oklch(26% 0.00847 349.24)",
+          "oklch(38% 0.00847 349.24)",
+          "oklch(49% 0.00847 349.24)",
+          "oklch(61% 0.00847 349.24)",
+          "oklch(72% 0.00847 349.24)",
+          "oklch(84% 0.00847 349.24)",
+          "oklch(95% 0.00847 349.24)"
+        ]
+      },
+      "dark-body": {
+        "role": "neutral",
+        "displayName": "Dark Body",
+        "tonalRamp": [
+          "oklch(15% 0.01983 352.77)",
+          "oklch(26% 0.01983 352.77)",
+          "oklch(38% 0.01983 352.77)",
+          "oklch(49% 0.01983 352.77)",
+          "oklch(61% 0.01983 352.77)",
+          "oklch(72% 0.01983 352.77)",
+          "oklch(84% 0.01983 352.77)",
+          "oklch(95% 0.01983 352.77)"
+        ]
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Dark Muted",
+        "tonalRamp": [
+          "oklch(15% 0.02814 347.40)",
+          "oklch(26% 0.02814 347.40)",
+          "oklch(38% 0.02814 347.40)",
+          "oklch(49% 0.02814 347.40)",
+          "oklch(61% 0.02814 347.40)",
+          "oklch(72% 0.02814 347.40)",
+          "oklch(84% 0.02814 347.40)",
+          "oklch(95% 0.02814 347.40)"
+        ]
+      },
+      "dark-accent": {
+        "role": "primary",
+        "displayName": "Dark Accent",
+        "tonalRamp": [
+          "oklch(15% 0.10611 11.64)",
+          "oklch(26% 0.10611 11.64)",
+          "oklch(38% 0.10611 11.64)",
+          "oklch(49% 0.10611 11.64)",
+          "oklch(61% 0.10611 11.64)",
+          "oklch(72% 0.10611 11.64)",
+          "oklch(84% 0.10611 11.64)",
+          "oklch(95% 0.10611 11.64)"
+        ]
+      },
+      "dark-accent-hover": {
+        "role": "primary",
+        "displayName": "Dark Accent Hover",
+        "tonalRamp": [
+          "oklch(15% 0.05591 10.00)",
+          "oklch(26% 0.05591 10.00)",
+          "oklch(38% 0.05591 10.00)",
+          "oklch(49% 0.05591 10.00)",
+          "oklch(61% 0.05591 10.00)",
+          "oklch(72% 0.05591 10.00)",
+          "oklch(84% 0.05591 10.00)",
+          "oklch(95% 0.05591 10.00)"
+        ]
+      },
+      "dark-accent-wash": {
+        "role": "primary",
+        "displayName": "Dark Accent Wash",
+        "tonalRamp": [
+          "oklch(15% 0.05459 2.45)",
+          "oklch(26% 0.05459 2.45)",
+          "oklch(38% 0.05459 2.45)",
+          "oklch(49% 0.05459 2.45)",
+          "oklch(61% 0.05459 2.45)",
+          "oklch(72% 0.05459 2.45)",
+          "oklch(84% 0.05459 2.45)",
+          "oklch(95% 0.05459 2.45)"
+        ]
+      },
+      "dark-line": {
+        "role": "neutral",
+        "displayName": "Dark Line",
+        "tonalRamp": [
+          "oklch(15% 0.02503 350.28)",
+          "oklch(26% 0.02503 350.28)",
+          "oklch(38% 0.02503 350.28)",
+          "oklch(49% 0.02503 350.28)",
+          "oklch(61% 0.02503 350.28)",
+          "oklch(72% 0.02503 350.28)",
+          "oklch(84% 0.02503 350.28)",
+          "oklch(95% 0.02503 350.28)"
+        ]
+      },
+      "dark-button-text": {
+        "role": "neutral",
+        "displayName": "Dark Button Text",
+        "tonalRamp": [
+          "oklch(15% 0.06701 0.26)",
+          "oklch(26% 0.06701 0.26)",
+          "oklch(38% 0.06701 0.26)",
+          "oklch(49% 0.06701 0.26)",
+          "oklch(61% 0.06701 0.26)",
+          "oklch(72% 0.06701 0.26)",
+          "oklch(84% 0.06701 0.26)",
+          "oklch(95% 0.06701 0.26)"
+        ]
+      },
+      "dark-control-border": {
+        "role": "neutral",
+        "displayName": "Dark Control Border",
+        "tonalRamp": [
+          "oklch(15% 0.04272 350.18)",
+          "oklch(26% 0.04272 350.18)",
+          "oklch(38% 0.04272 350.18)",
+          "oklch(49% 0.04272 350.18)",
+          "oklch(61% 0.04272 350.18)",
+          "oklch(72% 0.04272 350.18)",
+          "oklch(84% 0.04272 350.18)",
+          "oklch(95% 0.04272 350.18)"
+        ]
+      },
+      "dark-selection-bg": {
+        "role": "neutral",
+        "displayName": "Dark Selection Bg",
+        "tonalRamp": [
+          "oklch(15% 0.09305 1.30)",
+          "oklch(26% 0.09305 1.30)",
+          "oklch(38% 0.09305 1.30)",
+          "oklch(49% 0.09305 1.30)",
+          "oklch(61% 0.09305 1.30)",
+          "oklch(72% 0.09305 1.30)",
+          "oklch(84% 0.09305 1.30)",
+          "oklch(95% 0.09305 1.30)"
+        ]
+      },
+      "dark-selection-ink": {
+        "role": "neutral",
+        "displayName": "Dark Selection Ink",
+        "tonalRamp": [
+          "oklch(15% 0.01346 0.25)",
+          "oklch(26% 0.01346 0.25)",
+          "oklch(38% 0.01346 0.25)",
+          "oklch(49% 0.01346 0.25)",
+          "oklch(61% 0.01346 0.25)",
+          "oklch(72% 0.01346 0.25)",
+          "oklch(84% 0.01346 0.25)",
+          "oklch(95% 0.01346 0.25)"
+        ]
+      },
+      "dark-positive": {
+        "role": "neutral",
+        "displayName": "Dark Positive",
+        "tonalRamp": [
+          "oklch(15% 0.06058 159.93)",
+          "oklch(26% 0.06058 159.93)",
+          "oklch(38% 0.06058 159.93)",
+          "oklch(49% 0.06058 159.93)",
+          "oklch(61% 0.06058 159.93)",
+          "oklch(72% 0.06058 159.93)",
+          "oklch(84% 0.06058 159.93)",
+          "oklch(95% 0.06058 159.93)"
+        ]
+      },
+      "dark-error": {
+        "role": "neutral",
+        "displayName": "Dark Error",
+        "tonalRamp": [
+          "oklch(15% 0.08801 11.19)",
+          "oklch(26% 0.08801 11.19)",
+          "oklch(38% 0.08801 11.19)",
+          "oklch(49% 0.08801 11.19)",
+          "oklch(61% 0.08801 11.19)",
+          "oklch(72% 0.08801 11.19)",
+          "oklch(84% 0.08801 11.19)",
+          "oklch(95% 0.08801 11.19)"
+        ]
+      },
+      "qr-black": {
+        "role": "neutral",
+        "displayName": "Qr Black",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88)",
+          "oklch(26% 0.00000 89.88)",
+          "oklch(38% 0.00000 89.88)",
+          "oklch(49% 0.00000 89.88)",
+          "oklch(61% 0.00000 89.88)",
+          "oklch(72% 0.00000 89.88)",
+          "oklch(84% 0.00000 89.88)",
+          "oklch(95% 0.00000 89.88)"
+        ]
+      },
+      "qr-navy": {
+        "role": "neutral",
+        "displayName": "Qr Navy",
+        "tonalRamp": [
+          "oklch(15% 0.06082 250.30)",
+          "oklch(26% 0.06082 250.30)",
+          "oklch(38% 0.06082 250.30)",
+          "oklch(49% 0.06082 250.30)",
+          "oklch(61% 0.06082 250.30)",
+          "oklch(72% 0.06082 250.30)",
+          "oklch(84% 0.06082 250.30)",
+          "oklch(95% 0.06082 250.30)"
+        ]
+      },
+      "qr-forest": {
+        "role": "neutral",
+        "displayName": "Qr Forest",
+        "tonalRamp": [
+          "oklch(15% 0.06064 164.02)",
+          "oklch(26% 0.06064 164.02)",
+          "oklch(38% 0.06064 164.02)",
+          "oklch(49% 0.06064 164.02)",
+          "oklch(61% 0.06064 164.02)",
+          "oklch(72% 0.06064 164.02)",
+          "oklch(84% 0.06064 164.02)",
+          "oklch(95% 0.06064 164.02)"
+        ]
+      },
+      "qr-charcoal": {
+        "role": "neutral",
+        "displayName": "Qr Charcoal",
+        "tonalRamp": [
+          "oklch(15% 0.01593 305.66)",
+          "oklch(26% 0.01593 305.66)",
+          "oklch(38% 0.01593 305.66)",
+          "oklch(49% 0.01593 305.66)",
+          "oklch(61% 0.01593 305.66)",
+          "oklch(72% 0.01593 305.66)",
+          "oklch(84% 0.01593 305.66)",
+          "oklch(95% 0.01593 305.66)"
+        ]
+      },
+      "light-glass": {
+        "role": "neutral",
+        "displayName": "Light Glass",
+        "tonalRamp": [
+          "oklch(15% 0.00569 84.57 / 0.76)",
+          "oklch(26% 0.00569 84.57 / 0.76)",
+          "oklch(38% 0.00569 84.57 / 0.76)",
+          "oklch(49% 0.00569 84.57 / 0.76)",
+          "oklch(61% 0.00569 84.57 / 0.76)",
+          "oklch(72% 0.00569 84.57 / 0.76)",
+          "oklch(84% 0.00569 84.57 / 0.76)",
+          "oklch(95% 0.00569 84.57 / 0.76)"
+        ]
+      },
+      "light-glass-control": {
+        "role": "neutral",
+        "displayName": "Light Glass Control",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88 / 0.68)",
+          "oklch(26% 0.00000 89.88 / 0.68)",
+          "oklch(38% 0.00000 89.88 / 0.68)",
+          "oklch(49% 0.00000 89.88 / 0.68)",
+          "oklch(61% 0.00000 89.88 / 0.68)",
+          "oklch(72% 0.00000 89.88 / 0.68)",
+          "oklch(84% 0.00000 89.88 / 0.68)",
+          "oklch(95% 0.00000 89.88 / 0.68)"
+        ]
+      },
+      "light-glass-selected": {
+        "role": "neutral",
+        "displayName": "Light Glass Selected",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88 / 0.94)",
+          "oklch(26% 0.00000 89.88 / 0.94)",
+          "oklch(38% 0.00000 89.88 / 0.94)",
+          "oklch(49% 0.00000 89.88 / 0.94)",
+          "oklch(61% 0.00000 89.88 / 0.94)",
+          "oklch(72% 0.00000 89.88 / 0.94)",
+          "oklch(84% 0.00000 89.88 / 0.94)",
+          "oklch(95% 0.00000 89.88 / 0.94)"
+        ]
+      },
+      "light-glass-highlight": {
+        "role": "neutral",
+        "displayName": "Light Glass Highlight",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88 / 0.96)",
+          "oklch(26% 0.00000 89.88 / 0.96)",
+          "oklch(38% 0.00000 89.88 / 0.96)",
+          "oklch(49% 0.00000 89.88 / 0.96)",
+          "oklch(61% 0.00000 89.88 / 0.96)",
+          "oklch(72% 0.00000 89.88 / 0.96)",
+          "oklch(84% 0.00000 89.88 / 0.96)",
+          "oklch(95% 0.00000 89.88 / 0.96)"
+        ]
+      },
+      "light-glass-rim": {
+        "role": "neutral",
+        "displayName": "Light Glass Rim",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88 / 0.56)",
+          "oklch(26% 0.00000 89.88 / 0.56)",
+          "oklch(38% 0.00000 89.88 / 0.56)",
+          "oklch(49% 0.00000 89.88 / 0.56)",
+          "oklch(61% 0.00000 89.88 / 0.56)",
+          "oklch(72% 0.00000 89.88 / 0.56)",
+          "oklch(84% 0.00000 89.88 / 0.56)",
+          "oklch(95% 0.00000 89.88 / 0.56)"
+        ]
+      },
+      "dark-glass": {
+        "role": "neutral",
+        "displayName": "Dark Glass",
+        "tonalRamp": [
+          "oklch(15% 0.01292 342.77 / 0.8)",
+          "oklch(26% 0.01292 342.77 / 0.8)",
+          "oklch(38% 0.01292 342.77 / 0.8)",
+          "oklch(49% 0.01292 342.77 / 0.8)",
+          "oklch(61% 0.01292 342.77 / 0.8)",
+          "oklch(72% 0.01292 342.77 / 0.8)",
+          "oklch(84% 0.01292 342.77 / 0.8)",
+          "oklch(95% 0.01292 342.77 / 0.8)"
+        ]
+      },
+      "dark-glass-control": {
+        "role": "neutral",
+        "displayName": "Dark Glass Control",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88 / 0.065)",
+          "oklch(26% 0.00000 89.88 / 0.065)",
+          "oklch(38% 0.00000 89.88 / 0.065)",
+          "oklch(49% 0.00000 89.88 / 0.065)",
+          "oklch(61% 0.00000 89.88 / 0.065)",
+          "oklch(72% 0.00000 89.88 / 0.065)",
+          "oklch(84% 0.00000 89.88 / 0.065)",
+          "oklch(95% 0.00000 89.88 / 0.065)"
+        ]
+      },
+      "dark-glass-selected": {
+        "role": "neutral",
+        "displayName": "Dark Glass Selected",
+        "tonalRamp": [
+          "oklch(15% 0.10611 11.64 / 0.16)",
+          "oklch(26% 0.10611 11.64 / 0.16)",
+          "oklch(38% 0.10611 11.64 / 0.16)",
+          "oklch(49% 0.10611 11.64 / 0.16)",
+          "oklch(61% 0.10611 11.64 / 0.16)",
+          "oklch(72% 0.10611 11.64 / 0.16)",
+          "oklch(84% 0.10611 11.64 / 0.16)",
+          "oklch(95% 0.10611 11.64 / 0.16)"
+        ]
+      },
+      "dark-glass-highlight": {
+        "role": "neutral",
+        "displayName": "Dark Glass Highlight",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88 / 0.16)",
+          "oklch(26% 0.00000 89.88 / 0.16)",
+          "oklch(38% 0.00000 89.88 / 0.16)",
+          "oklch(49% 0.00000 89.88 / 0.16)",
+          "oklch(61% 0.00000 89.88 / 0.16)",
+          "oklch(72% 0.00000 89.88 / 0.16)",
+          "oklch(84% 0.00000 89.88 / 0.16)",
+          "oklch(95% 0.00000 89.88 / 0.16)"
+        ]
+      },
+      "dark-glass-rim": {
+        "role": "neutral",
+        "displayName": "Dark Glass Rim",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88 / 0.085)",
+          "oklch(26% 0.00000 89.88 / 0.085)",
+          "oklch(38% 0.00000 89.88 / 0.085)",
+          "oklch(49% 0.00000 89.88 / 0.085)",
+          "oklch(61% 0.00000 89.88 / 0.085)",
+          "oklch(72% 0.00000 89.88 / 0.085)",
+          "oklch(84% 0.00000 89.88 / 0.085)",
+          "oklch(95% 0.00000 89.88 / 0.085)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Page Heading",
+        "purpose": "Single introductory heading; mobile overrides are 32px and 28px."
+      },
+      "control": {
+        "displayName": "Action Labels",
+        "purpose": "Compact export labels; tablet size is 11px, mobile returns to 12px."
+      },
+      "tab": {
+        "displayName": "Glass Navigation",
+        "purpose": "Portfolio system stack for header, segmented menu, and mobile dock; content retains Manrope."
+      }
+    },
+    "shadows": [
+      {
+        "name": "light-floating-glass",
+        "value": "0 12px 32px -14px rgba(53, 31, 40, .24), inset 0 1px 0 var(--glass-highlight), inset 0 0 0 1px var(--glass-rim)",
+        "purpose": "Light header and mobile dock; resolves highlight and rim in the active theme."
+      },
+      {
+        "name": "dark-floating-glass",
+        "value": "0 14px 36px -14px rgba(0, 0, 0, .52), inset 0 1px 0 var(--glass-highlight), inset 0 0 0 1px var(--glass-rim)",
+        "purpose": "Dark header and mobile dock; resolves highlight and rim in the active theme."
+      },
+      {
+        "name": "glass-control",
+        "value": "0 4px 12px -10px rgba(53, 31, 40, .24), inset 0 1px 0 var(--glass-highlight), inset 0 0 0 1px var(--line)",
+        "purpose": "Shared control depth in both themes; highlight and line resolve with appearance."
+      },
+      {
+        "name": "selected-tab",
+        "value": "0 4px 12px -8px rgba(53, 31, 40, .24), inset 0 1px 0 var(--glass-highlight)",
+        "purpose": "Selected segmented menu tab."
+      },
+      {
+        "name": "primary-action",
+        "value": "0 6px 16px -10px rgba(53, 31, 40, .4), inset 0 1px 0 rgba(255, 255, 255, .28)",
+        "purpose": "Primary Download PNG action."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state-transition",
+        "value": "160ms cubic-bezier(.22,1,.36,1)",
+        "purpose": "Color, background, and border state changes; removed for reduced motion."
+      },
+      {
+        "name": "loading-spin",
+        "value": "1s linear infinite",
+        "purpose": "Loading icon rotation; removed for reduced motion."
+      },
+      {
+        "name": "anchor-scroll",
+        "value": "smooth",
+        "purpose": "Native dock anchors; removed for reduced motion."
+      },
+      {
+        "name": "button-press",
+        "value": "scale(.98)",
+        "purpose": "Immediate active feedback on enabled export buttons."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-min",
+        "value": "1400px"
+      },
+      {
+        "name": "compact-desktop-max",
+        "value": "1100px"
+      },
+      {
+        "name": "mobile-max",
+        "value": "760px"
+      },
+      {
+        "name": "narrow-mobile-max",
+        "value": "380px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Accent-filled pill export with a portfolio inset highlight.",
+      "html": "<button class=\"ds-primary\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><path d=\"M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4\"/></svg>Download PNG</button>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px;border-radius:26px;font-family:Manrope,sans-serif;font-size:12px;font-weight:500;white-space:nowrap;cursor:pointer;transition:color 160ms cubic-bezier(.22,1,.36,1),background-color 160ms cubic-bezier(.22,1,.36,1),border-color 160ms cubic-bezier(.22,1,.36,1);background:var(--accent,#9f1239);color:var(--button-text,#fff);border:0;box-shadow:0 6px 16px -10px rgba(53,31,40,.4),inset 0 1px 0 rgba(255,255,255,.28)}.ds-primary:hover:not(:disabled){background:var(--accent-hover,#881337)}.ds-primary:active:not(:disabled){transform:scale(.98)}.ds-primary:focus-visible{outline:2px solid var(--accent,#9f1239);outline-offset:4px;}.ds-primary:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none}}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Glass pill Copy PNG action with shared control depth.",
+      "html": "<button class=\"ds-secondary\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><rect x=\"9\" y=\"9\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1\"/></svg>Copy PNG</button>",
+      "css": ".ds-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px;border-radius:26px;font-family:Manrope,sans-serif;font-size:12px;font-weight:500;white-space:nowrap;cursor:pointer;transition:color 160ms cubic-bezier(.22,1,.36,1),background-color 160ms cubic-bezier(.22,1,.36,1),border-color 160ms cubic-bezier(.22,1,.36,1);background:var(--glass-control,rgba(255,255,255,.68));color:var(--ink,#292524);border:0;box-shadow:var(--glass-control-shadow,0 4px 12px -10px rgba(53,31,40,.24),inset 0 1px 0 rgba(255,255,255,.96),inset 0 0 0 1px #e7dfdb)}.ds-secondary:hover:not(:disabled){background:var(--glass-selected,rgba(255,255,255,.94))}.ds-secondary:active:not(:disabled){transform:scale(.98)}.ds-secondary:focus-visible{outline:2px solid var(--accent,#9f1239);outline-offset:4px;}.ds-secondary:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-secondary{transition:none}}@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){.ds-secondary{background:var(--surface,#fff)}}"
+    },
+    {
+      "name": "Website URL Input",
+      "kind": "input",
+      "refersTo": "url-input",
+      "description": "Glass URL pill with a visible destination label and help.",
+      "html": "<label class=\"ds-label\" for=\"ds-url\">Where should it take you?</label><div class=\"ds-url\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><path d=\"m10 13 4-4M8 15l-2 2a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 2 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0\"/></svg><input id=\"ds-url\" aria-describedby=\"ds-help\" inputmode=\"url\" placeholder=\"your-website.com\" /></div><p class=\"ds-help\" id=\"ds-help\">Paste a link. We’ll add https:// if it’s missing</p>",
+      "css": ".ds-label{display:block;font:600 15px Manrope,sans-serif;color:var(--ink,#292524);margin-bottom:12px}.ds-url{display:flex;align-items:center;gap:12px;min-height:56px;padding:0 16px;border:1px solid var(--control-border,#c9bcb5);border-radius:28px;background:var(--glass-control,rgba(255,255,255,.68));box-shadow:inset 0 1px 0 var(--glass-highlight,rgba(255,255,255,.96));color:var(--muted,#75665f);transition:border-color 160ms cubic-bezier(.22,1,.36,1)}.ds-url:hover{border-color:var(--control-border,#c9bcb5)}.ds-url:focus-within{outline:2px solid var(--accent,#9f1239);outline-offset:2px;border-color:var(--accent,#9f1239)}.ds-url input{width:100%;min-width:0;border:0;outline:none;background:none;color:var(--ink,#292524);font:15px Manrope,sans-serif;padding:16px 0;caret-color:var(--accent,#9f1239)}.ds-url input::placeholder{color:var(--muted,#75665f);opacity:1}.ds-url:has(input[aria-invalid=true]){border-color:var(--error,#a51d35)}.ds-help{margin:8px 0 0;color:var(--muted,#75665f);font:12px/1.6 Manrope,sans-serif}@media(prefers-reduced-motion:reduce){.ds-url{transition:none}}@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){.ds-url{background:var(--surface,#fff)}}"
+    },
+    {
+      "name": "Customization Tabs",
+      "kind": "nav",
+      "refersTo": "tabs",
+      "description": "Portfolio glass segmented menu with a highlighted active pill.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" aria-label=\"Customization categories\"><button role=\"tab\" aria-selected=\"true\">Style</button><button role=\"tab\" aria-selected=\"false\" tabindex=\"-1\">Colors</button><button role=\"tab\" aria-selected=\"false\" tabindex=\"-1\">Logo</button></div>",
+      "css": ".ds-tabs{display:flex;gap:4px;padding:4px;border-radius:28px;background:var(--glass-control,rgba(255,255,255,.68));box-shadow:inset 0 1px 0 var(--glass-highlight,rgba(255,255,255,.96)),inset 0 0 0 1px var(--glass-rim,rgba(255,255,255,.56))}.ds-tabs button{display:flex;align-items:center;justify-content:center;gap:8px;min-width:40px;min-height:44px;padding:12px 24px;border:0;border-radius:24px;background:none;color:var(--body,#62574e);font:500 14px -apple-system,BlinkMacSystemFont,Manrope,sans-serif;cursor:pointer;transition:color 160ms cubic-bezier(.22,1,.36,1),background-color 160ms cubic-bezier(.22,1,.36,1)}.ds-tabs button:hover{color:var(--ink,#292524)}.ds-tabs button[aria-selected=true]{color:var(--accent,#9f1239);background:var(--glass-selected,rgba(255,255,255,.94));box-shadow:0 4px 12px -8px rgba(53,31,40,.24),inset 0 1px 0 var(--glass-highlight,rgba(255,255,255,.96))}.ds-tabs button:focus-visible{outline:2px solid var(--accent,#9f1239);outline-offset:4px;}@media(max-width:760px){.ds-tabs button{padding-inline:20px;font-size:13px}}@media(max-width:380px){.ds-tabs button{padding-inline:16px}}@media(prefers-reduced-motion:reduce){.ds-tabs button{transition:none}}@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){.ds-tabs{background:var(--surface,#fff)}}@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){.ds-tabs button[aria-selected=true]{background:var(--accent-wash,#fcecf1)}}"
+    },
+    {
+      "name": "Geometric Preset",
+      "kind": "custom",
+      "refersTo": "preset",
+      "description": "Rounded glass native-radio tile with a selected accent inset outline.",
+      "html": "<label class=\"ds-preset\"><input type=\"radio\" name=\"ds-frame\" checked aria-label=\"Rounded corner frame\"/><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"26\" height=\"26\" rx=\"5.6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"/><rect x=\"11\" y=\"11\" width=\"10\" height=\"10\" fill=\"currentColor\"/></svg><span>Rounded</span></label>",
+      "css": ".ds-preset{position:relative;display:inline-flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;min-height:44px;min-width:88px;padding:12px 8px;border:0;border-radius:16px;background:var(--glass-control,rgba(255,255,255,.68));box-shadow:var(--glass-control-shadow,0 4px 12px -10px rgba(53,31,40,.24),inset 0 1px 0 rgba(255,255,255,.96),inset 0 0 0 1px #e7dfdb);font:12px/1.4 Manrope,sans-serif;color:var(--body,#62574e);text-align:center;cursor:pointer;user-select:none;transition:color 160ms cubic-bezier(.22,1,.36,1),background-color 160ms cubic-bezier(.22,1,.36,1)}.ds-preset input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.ds-preset:hover{background:var(--glass-selected,rgba(255,255,255,.94))}.ds-preset:has(input:checked){background:var(--glass-selected,rgba(255,255,255,.94));color:var(--accent,#9f1239);box-shadow:inset 0 1px 0 var(--glass-highlight,rgba(255,255,255,.96)),inset 0 0 0 1px var(--accent,#9f1239)}.ds-preset:has(input:focus-visible){outline:2px solid var(--accent,#9f1239);outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-preset{transition:none}}@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){.ds-preset{background:var(--surface,#fff)}}@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){.ds-preset:has(input:checked){background:var(--accent-wash,#fcecf1)}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Portfolio Workspace",
+    "overview": "The portfolio workspace carries Sakuna’s existing ivory and burgundy light theme, plum and rose dark theme, and Manrope content typography into a precise, warm, unhurried utility. Floating liquid-glass navigation, rounded controls, inset highlights, and soft shadows now follow the same portfolio system. This records the implemented visual world and the user’s explicit request to carry over its glass design and menu.\n\nThe density comes from small, clearly labeled choice sets with visible geometric samples. Translucent chrome frames an opaque QR proof whose colors stay independent of appearance. The interface uses one accent for actions, selection, and focus. State-color transitions, smooth anchor scrolling, a small pressed-button response, and loading rotation provide feedback; reduced motion removes transitions, animation, and smooth scrolling. Gradients remain excluded: inset edges provide the glass sheen.",
+    "keyCharacteristics": [
+      "Exact portfolio colors and glass treatments in light and dark appearances.",
+      "Locally hosted Manrope content with the portfolio’s system-font navigation stack.",
+      "Floating blurred header and a safe-area-aware mobile navigation dock.",
+      "Inset highlights and soft shadows around pill and rounded controls.",
+      "Geometric presets and an opaque, theme-independent QR proof."
+    ],
+    "rules": [
+      {
+        "name": "The Portfolio Continuity Rule",
+        "body": "Preserve the portfolio’s exact theme and glass colors, Manrope content typography, and system-font navigation stack; never introduce gradients.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stable Artifact Rule",
+        "body": "Changing the interface theme must not change the QR code’s selected ink or background.",
+        "section": "colors"
+      },
+      {
+        "name": "The Glass Edge Rule",
+        "body": "Create sheen with inset highlights and rims; never add a gradient overlay.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Opaque Proof Rule",
+        "body": "Keep glass effects in the interface chrome and controls; keep the QR proof free of translucency and backdrop blur.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve exact portfolio light, dark, and glass colors and use System as the initial appearance.",
+      "Do use Manrope for content and the portfolio’s system-font stack for glass navigation.",
+      "Do retain visible focus treatments and native radio semantics for presets.",
+      "Do show the same geometric idea in the preset sample and resulting QR artifact.",
+      "Do keep QR ink and background stable while the interface theme changes.",
+      "Do retain reduced-motion, reduced-transparency, and higher-contrast fallbacks.",
+      "Do reserve safe-area spacing and document clearance for the floating mobile dock."
+    ],
+    "donts": [
+      "Don’t use gradients.",
+      "Don’t replace the established portfolio palette or introduce another display font.",
+      "Don’t apply glass translucency or backdrop blur to the QR proof.",
+      "Don’t rely on accent color alone to communicate selected, invalid, or ready states.",
+      "Don’t recolor the QR proof to match dark appearance."
+    ]
+  }
+}
