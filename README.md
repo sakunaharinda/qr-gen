@@ -24,7 +24,9 @@ The production site is generated in `dist/`. Assets use relative build paths so 
 
 Public URL: https://sakunah.com/qr-gen/.
 
-The app is published in the `qr-gen/` directory of `sakunaharinda/sakunaharinda.github.io`, whose existing GitHub Pages site owns `sakunah.com`. This source repository remains `sakunaharinda/qr-code-generator`. The portfolio's existing Pages deployment publishes the compiled app alongside the portfolio.
+The app is deployed directly from [sakunaharinda/qr-gen](https://github.com/sakunaharinda/qr-gen) using GitHub Actions. GitHub Pages inherits the `sakunah.com` custom domain from the account's portfolio site and publishes this project at `/qr-gen/`. This project does not need a `CNAME` file or separate DNS records.
+
+Every push to `main` runs `.github/workflows/deploy-pages.yml`: it installs locked dependencies, runs the unit tests, builds the app, and publishes `dist/` to the `github-pages` environment. The workflow can also be run manually from the Actions tab. Repository Settings → Pages must use **GitHub Actions** as its source.
 
 Build with the deployment path embedded in asset URLs:
 
@@ -32,7 +34,7 @@ Build with the deployment path embedded in asset URLs:
 npm run build:pages
 ```
 
-To publish an update, copy the contents of `dist/` into `qr-gen/` in the portfolio repository, commit that directory, and push its `master` branch. Leave the portfolio's root `index.html` and `CNAME` intact. A push to this source repository alone does not publish an update to the website.
+To publish an update, commit the source changes and push `main` to `origin`. Do not copy build files into the portfolio repository. The deployed `deployment.json` records the source repository and commit used by the workflow.
 
 Verify a deployed version with:
 
@@ -40,7 +42,7 @@ Verify a deployed version with:
 QR_PAGES_URL=https://sakunah.com/qr-gen/ npm run test:pages
 ```
 
-The same smoke test can target a local static server hosting the portfolio directory.
+The same smoke test can target any local static server serving the compiled app at `/qr-gen/`.
 
 ## Features
 
